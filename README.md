@@ -2,8 +2,6 @@
 
 Tugas Studi Kasus 01 (Web Application Development), Kelompok 1.
 
-Branch `nabil` berisi Modul A (Katalog & Buku), dikerjakan oleh Nabil Athalla (102022300363). Modul lain (Anggota & Kartu, Penerbit & Supplier, Fasilitas & Area) dikerjakan anggota kelompok lain di branch masing-masing.
-
 ## Tentang modul ini
 
 Modul A dipakai untuk mengelola data buku: judul, ISBN, penulis, penerbit, tahun terbit, kategori, stok, jumlah halaman, deskripsi, dan cover. Ada pencarian berdasarkan judul atau penulis, dan daftar buku dibagi per 10 data.
